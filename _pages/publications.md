@@ -27,6 +27,7 @@ A full list is also available on [Google Scholar](https://scholar.google.com/cit
 * Chaewon Yun\*, Jiho Mun\*, and Jaeyeon Jang†, Multimodal prototype-energy learning for few-shot open-set recognition in zero-day attack detection.
 * Sungkyu Jung and Jaeyeon Jang†, Synergizing feature pyramid truncation and decoupled attention for real-time small UAV detection.
 * Soonjae Kwon, Gyeol Koh, and Jaeyeon Jang†, Customer-adaptive variable-pair selection and temporal cross-attention for credit card default prediction.
+* Hyunjae Park, Jungwon Seo, and Jaeyeon Jang†, RIM-FL: Robust incomplete multimodal federated learning under client- and sample-level missingness.
 
 ## 2026
 
